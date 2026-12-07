@@ -35,6 +35,7 @@ jobs:
       - name: Upload link report
         if: always()
         uses: actions/upload-artifact@v4
+          retention-days: 3
         with:
           name: project-link-check
           path: artifacts/
